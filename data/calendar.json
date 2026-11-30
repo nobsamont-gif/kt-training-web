@@ -239,6 +239,14 @@
         "updatedBy": "Nobsamon",
         "updatedAt": "2026-11-27T03:37:27.078Z"
       }
+    },
+    "pc02": {
+      "2026-11-03": {
+        "type": "wfh",
+        "place": "",
+        "updatedBy": "Nobsamon",
+        "updatedAt": "2026-11-30T02:34:15.255Z"
+      }
     }
   },
   "holidays": [],
@@ -254,6 +262,12 @@
       "by": "Nobsamon",
       "action": "schedule",
       "detail": "Nobsamon Thadtapong (Oy) · 05/12/2026 · Holiday"
+    },
+    {
+      "at": "2026-11-30T02:34:15.256Z",
+      "by": "Nobsamon",
+      "action": "schedule",
+      "detail": "Supamas Tevadithep (Ying) · 03/11/2026 · WFH"
     }
   ]
 }
