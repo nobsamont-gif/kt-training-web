@@ -20,21 +20,21 @@
       "by": "ta008955",
       "steps": {
         "hbi": true,
-        "register": true,
+        "register": false,
         "email": true,
         "payment": true,
         "dsd": true
       },
       "stepTs": {
         "hbi": "25/08/2026",
-        "register": "25/08/2026",
+        "register": null,
         "email": "25/08/2026",
         "payment": "25/08/2026",
         "dsd": "25/08/2026"
       },
       "stepBy": {
         "hbi": "ta008955",
-        "register": "ta008955",
+        "register": null,
         "email": "ta008955",
         "payment": "ta008955",
         "dsd": "ta008955"
