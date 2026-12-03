@@ -52,9 +52,11 @@
       "type": "Training & Engagement",
       "role": "Training",
       "genpo": null,
-      "status": "pending",
+      "status": "active",
       "admin": false,
-      "createdAt": "2026-12-03T03:02:32.917Z"
+      "createdAt": "2026-12-03T03:02:32.917Z",
+      "approvedBy": "Nobsamon",
+      "approvedAt": "2026-12-03T03:02:45.131Z"
     }
   ]
 }
