@@ -45,6 +45,16 @@
       "createdAt": "2026-09-16T08:33:26.368Z",
       "approvedBy": "Nobsamon",
       "approvedAt": "2026-09-16T08:33:34.480Z"
+    },
+    {
+      "username": "Phornphan Promma",
+      "passHash": "pbkdf2$100000$8cklr2wXZF8/zjwfRDniCA==$jZX7sGjKNJtf4GL581MjPLY4iX514w8OnsTZpbpHq6Y=",
+      "type": "Training & Engagement",
+      "role": "Training",
+      "genpo": null,
+      "status": "pending",
+      "admin": false,
+      "createdAt": "2026-12-03T03:02:32.917Z"
     }
   ]
 }
